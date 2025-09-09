@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishant Kirana Store</title>
+<body>
+   
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      background: #ca5c0e;
+      color: #fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav .search {
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: none;
+      width: 300px;
+      max-width: 70%;
+    }
+
+    nav .links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav .links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav .links a:hover {
+      color: #f39c12;
+    }
+
+    /* Hero Section */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      padding: 2rem;
+    }
+
+    .header img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .header img:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Sections */
+    section {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #f45906;
+    }
+
+    section p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #ca5c0e;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      nav .search {
+        width: 100%;
+      }
+
+      .header {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo">ISHANT KIRANA STORE</div>
+      <input type="search" placeholder="Search for Rice, Dal, Oil, Flour, Sugar, Spices, etc." class="search">
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#item">Food</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#about">About Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Images -->
+  <div class="header" id="home">
+        <img src="https://i.pinimg.com/736x/6c/a8/f0/6ca8f02f56d48f0daf38063da995e763.jpg" alt="Food">
+        <img src="https://5.imimg.com/data5/WX/ZG/EA/SELLER-66058742/fmcg-food-items-500x500.jpg" alt="FMCG">
+        </div>
+
+  <!-- Food Section -->
+  <section id="item">
+    <h2>Our Food Products</h2>
+    <p>We provide high-quality rice, dal, flour, oil, sugar, spices, and more. All items are fresh, hygienic, and delivered with care.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@ishantkirana.com | Phone: +91 9876543210</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Ishant Kirana Store has been serving customers with fresh grocery items and daily essentials. Our goal is to provide affordable and quality products for every household.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Ishant Kirana Store | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+
+    // Search functionality (basic filter simulation)
+    const searchInput = document.querySelector(".search");
+    searchInput.addEventListener("keypress", function(e) {
+      if (e.key === "Enter") {
+        alert("Searching for: " + searchInput.value);
+      }
+    });
+  </script>
+
+</body>
+</html>
